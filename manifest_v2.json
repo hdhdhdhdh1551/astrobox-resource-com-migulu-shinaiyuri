@@ -23,7 +23,18 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=ZccQ4t5ykK4ZCQbzPPyCwSPXtK8Jwo0MRoOIalGCLI%2BG0zGL9YW%2F%2Bbmp1xFnC%2FBV&busi_data=eyJncm91cENvZGUiOiI1OTAyNDg3NTEiLCJ0b2tlbiI6InhHY3REc21zcnNxbFhjbW5LL2E0V0VqbEN1WHkvR0xOaU9YdmlrbVkrelBaZWg0QnJzQWVVdS8vajh2QUFkRG4iLCJ1aW4iOiIyNzM5MzM1NjA2In0%3D&data=3ESnA3li-Vi7h5IuVH6XVB9A4lb0XBFhf7TpOLUgEXOt2jrQsIU-ViV7danyHbGWHVcTjvf7q8iFFI60fgfn_g&svctype=4&tempid=h5_group_info",
+      "icon": "chat"
+    },
+    {
+      "title": "官网",
+      "url": "https://hdhdhdhdh1551.github.io/migulu-games/#home",
+      "icon": "globe"
+    }
+  ],
   "downloads": {
     "xmrw5": {
       "version": "1.0.3",

@@ -27,10 +27,14 @@
  "links": [],
  "downloads": {
   "xmrw5": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-rw6.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-rw6.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -42,10 +46,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-rw6.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-rw6.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -57,10 +65,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-rw6.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-rw6.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -72,10 +84,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -87,10 +103,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -102,10 +122,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -117,10 +141,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -132,10 +160,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -147,10 +179,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-band.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-band.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -162,10 +198,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-band.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-band.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -177,10 +217,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -192,10 +236,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -207,10 +255,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -222,10 +274,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -237,10 +293,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -252,10 +312,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.20_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.21_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.20",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"

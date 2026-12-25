@@ -27,10 +27,14 @@
  "links": [],
  "downloads": {
   "xmrw5": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-rw6.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-rw6.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -54,10 +58,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-rw6.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-rw6.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -81,10 +89,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-rw6.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-rw6.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -108,10 +120,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -135,10 +151,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -162,10 +182,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -189,10 +213,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -216,10 +244,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -243,10 +275,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-band.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-band.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -270,10 +306,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-band.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-band.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -297,10 +337,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -324,10 +368,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -351,10 +399,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -378,10 +430,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -405,10 +461,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -432,10 +492,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.26",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
-   "versionCode": 27,
+   "version": "1.0.27",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
+   "versionCode": 28,
    "updatelogs": [
+    {
+     "version": "1.0.27",
+     "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.26",
      "content": "修复新装/未存设置时剧情文字不显示的问题"

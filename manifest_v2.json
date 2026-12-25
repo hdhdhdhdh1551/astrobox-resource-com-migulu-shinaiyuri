@@ -27,10 +27,14 @@
  "links": [],
  "downloads": {
   "xmrw5": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-rw6.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-rw6.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -50,10 +54,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-rw6.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-rw6.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -73,10 +81,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-rw6.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-rw6.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -96,10 +108,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -119,10 +135,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -142,10 +162,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -165,10 +189,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -188,10 +216,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -211,10 +243,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-band.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-band.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -234,10 +270,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-band.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-band.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -257,10 +297,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -280,10 +324,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -303,10 +351,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -326,10 +378,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -349,10 +405,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -372,10 +432,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.25",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.26_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.25",
      "content": "修复点开始游戏重启；轻入口减负，导入器自动跳转恢复"

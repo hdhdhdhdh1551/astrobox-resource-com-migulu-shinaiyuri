@@ -27,10 +27,14 @@
  "links": [],
  "downloads": {
   "xmrw5": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-rw6.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-rw6.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -66,10 +70,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-rw6.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-rw6.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -105,10 +113,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-rw6.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-rw6.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -144,10 +156,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-capsule.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -183,10 +199,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-capsule.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -222,10 +242,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-capsule.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -261,10 +285,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-capsule.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -300,10 +328,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-capsule.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -339,10 +371,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-band.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-band.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -378,10 +414,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-band.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-band.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -417,10 +457,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-round.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -456,10 +500,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-round.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -495,10 +543,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-round.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -534,10 +586,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-round.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -573,10 +629,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-round.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"
@@ -612,10 +672,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.29",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.29_code30-round.rpk",
-   "versionCode": 30,
+   "version": "1.0.30",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
+   "versionCode": 35,
    "updatelogs": [
+    {
+     "version": "1.0.30",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
+    },
     {
      "version": "1.0.29",
      "content": "修复人物脸部与立绘不对齐、胶囊屏存档/读档退不出及各界面列表滑动与右滑返回的问题"

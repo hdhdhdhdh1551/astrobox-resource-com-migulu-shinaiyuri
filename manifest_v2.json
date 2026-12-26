@@ -27,10 +27,14 @@
  "links": [],
  "downloads": {
   "xmrw5": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-rw6.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-rw6.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -58,10 +62,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-rw6.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-rw6.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -89,10 +97,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-rw6.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-rw6.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -120,10 +132,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -151,10 +167,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -182,10 +202,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -213,10 +237,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -244,10 +272,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-capsule.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -275,10 +307,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-band.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-band.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -306,10 +342,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-band.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-band.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -337,10 +377,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-round.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -368,10 +412,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-round.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -399,10 +447,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-round.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -430,10 +482,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-round.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -461,10 +517,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-round.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"
@@ -492,10 +552,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.27",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.27_code28-round.rpk",
-   "versionCode": 28,
+   "version": "1.0.28",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.28_code29-round.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.28",
+     "content": "修复人物脸部与立绘不对齐的问题"
+    },
     {
      "version": "1.0.27",
      "content": "修复导入 CG 在剧情中不显示的问题，导入后剧情内可正常显示 CG"

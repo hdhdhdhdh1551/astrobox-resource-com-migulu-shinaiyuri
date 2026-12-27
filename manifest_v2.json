@@ -27,10 +27,14 @@
  "links": [],
  "downloads": {
   "xmrw5": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-rw6.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-rw6.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -78,10 +82,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-rw6.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-rw6.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -129,10 +137,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-rw6.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-rw6.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -180,10 +192,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-capsule.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -231,10 +247,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-capsule.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -282,10 +302,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-capsule.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -333,10 +357,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-capsule.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -384,10 +412,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-capsule.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -435,10 +467,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-band.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-band.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -486,10 +522,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-band.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-band.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -537,10 +577,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-round.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-round.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -588,10 +632,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-round.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-round.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -639,10 +687,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-round.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-round.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -690,10 +742,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-round.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-round.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -741,10 +797,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-round.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-round.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -792,10 +852,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.32",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.32_code37-round.rpk",
-   "versionCode": 37,
+   "version": "1.0.33",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-round.rpk",
+   "versionCode": 38,
    "updatelogs": [
+    {
+     "version": "1.0.33",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.32",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"

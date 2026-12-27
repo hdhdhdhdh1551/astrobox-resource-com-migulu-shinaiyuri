@@ -27,10 +27,14 @@
  "links": [],
  "downloads": {
   "xmrw5": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-rw6.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-rw6.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -70,10 +74,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-rw6.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-rw6.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -113,10 +121,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-rw6.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-rw6.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -156,10 +168,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-capsule.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -199,10 +215,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-capsule.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -242,10 +262,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-capsule.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -285,10 +309,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-capsule.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -328,10 +356,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-capsule.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-capsule.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -371,10 +403,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-band.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-band.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -414,10 +450,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-band.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-band.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -457,10 +497,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-round.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -500,10 +544,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-round.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -543,10 +591,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-round.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -586,10 +638,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-round.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -629,10 +685,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-round.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"
@@ -672,10 +732,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.30",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.30_code35-round.rpk",
-   "versionCode": 35,
+   "version": "1.0.31",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.31_code36-round.rpk",
+   "versionCode": 36,
    "updatelogs": [
+    {
+     "version": "1.0.31",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.30",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡；修复云存档后变卡"

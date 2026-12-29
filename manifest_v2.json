@@ -192,10 +192,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.33",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
-   "versionCode": 38,
+   "version": "1.0.37",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.37_code42-capsule.rpk",
+   "versionCode": 42,
    "updatelogs": [
+    {
+     "version": "1.0.37",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.33",
      "content": "修复上一版更新后无法打开的问题"
@@ -247,10 +251,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.33",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
-   "versionCode": 38,
+   "version": "1.0.37",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.37_code42-capsule.rpk",
+   "versionCode": 42,
    "updatelogs": [
+    {
+     "version": "1.0.37",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.33",
      "content": "修复上一版更新后无法打开的问题"
@@ -302,10 +310,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.33",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
-   "versionCode": 38,
+   "version": "1.0.37",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.37_code42-capsule.rpk",
+   "versionCode": 42,
    "updatelogs": [
+    {
+     "version": "1.0.37",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.33",
      "content": "修复上一版更新后无法打开的问题"
@@ -357,10 +369,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.33",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
-   "versionCode": 38,
+   "version": "1.0.37",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.37_code42-capsule.rpk",
+   "versionCode": 42,
    "updatelogs": [
+    {
+     "version": "1.0.37",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.33",
      "content": "修复上一版更新后无法打开的问题"
@@ -412,10 +428,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.33",
-   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.33_code38-capsule.rpk",
-   "versionCode": 38,
+   "version": "1.0.37",
+   "file_name": "downloads/com.migulu.shinaiyuri.release.1.0.37_code42-capsule.rpk",
+   "versionCode": 42,
    "updatelogs": [
+    {
+     "version": "1.0.37",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.33",
      "content": "修复上一版更新后无法打开的问题"
